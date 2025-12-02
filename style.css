@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+:root{
+    --gray: #4D533C;
+    --green: #B6C197;
+}
+body{
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+.main-section{
+    width: 100vw;
+    height: 100vh;
+    background: url("img/bg.jpg");
+    background-size: cover;
+    color: white;
+    padding: 0 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.main-section>header{
+    padding-top: 30px;
+}
+.main-section article{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.main-section article h1{
+    font-size: 60px;
+    line-height: 72px;
+    max-width: 40vw;
+}
+.main-section .min-text{
+    width: 35vw;
+}
+.main-section a{
+    color: #FFD723;
+    font-weight: 600;
+}
+
+.deation-section{
+    padding: 100px 10%;
+    height: 800px;
+}
+.deation-section>h1{
+    color: var(--gray);
+    width: 600px;
+    margin-bottom: 50px;
+}
+.deation-section>article{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 120px;
+}
+.deation-section>article>div{
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.deation-section>article>div>a{
+    position: absolute;
+    bottom: 0;
+    color: var(--gray);
+    font-size: 24px;
+    font-weight: 600;
+    transition: .3s;
+}
+.deation-section>article>div>a:hover{
+    color: #FFD723;
+}
+.deation-section>article>div>h3{
+    color: var(--gray);
+    font-size: 26px;
+    text-transform: uppercase;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+.deation-section>article>div>p{
+    color: var(--gray);
+    font-size: 20px;
+    line-height: 38px;
+}
+.amazing-section{
+    width: 90%;
+    padding: 100px 0 100px 10vw;
+    background-color: #fafafa;
+    box-shadow: 50px 130px 100px rgba(0, 0, 0, 0.145947);
+    transform: translateY(50%);
+    margin-top: -200px;
+}
+.amazing-section>h1{
+    color: var(--gray);
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 72px;
+    margin-bottom: 50px;
+}
+.amazing-section>a{
+    color: #CCC;
+    font-weight: 700;
+    transition: .3s;
+}
+.amazing-section>a:hover{
+    color: #FFD723;
+}
+.footer-section{
+    background: url(img/footer-bg.jpg);
+    display: flex;
+    flex-direction: column;
+    padding: 350px 10% 0 10%;
+}
+.footer-section p{
+    flex-direction: column;
+}
+.footer-section p{
+    color: var(--green);
+    font-size: 22px;
+}
+.footer-section h5{
+    color: white;
+    font-weight: 600;
+    font-size: 20px;
+}
+.footer-section .address-block{
+    display: grid;
+    grid-template-columns: 300px 500px;
+    border-bottom: solid 2px #5D6544;
+    padding-bottom: 75px;
+}
+.footer-section>.address-block>div>p{
+    margin-bottom: 30px;
+}
+.footer-section>.nav-block{
+    padding: 75px 0;
+    border-bottom: solid 2px #5D6544;
+    display: grid;
+    width: 100%;
+    grid-template-columns: 2fr 1fr;
+}
+.footer-section>.nav-block>.nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.footer-section div h5{
+    margin-bottom: 20px;
+}
+.footer-section .nav div{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.footer-section .contact>h3{
+    color: white;
+    font-size: 22px;
+}
+.footer-section .contact>h2{
+    color: white;
+    font-size: 32px;
+}
+.footer-section .contact{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    padding-left: 75px;
+    border-left: 2px solid #5D6544;
+}
+.footer-section footer{
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-section .contact div{
+    display: flex;
+    gap: 20px;
+}
+.footer-section .contact div a{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    background-color: #ffd72372;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.508);
+    text-decoration: none;
+    transition: .3s;
+    font-size: 22px;
+}
+.footer-section .contact div a:hover{
+    color: white;
+    background-color: #FFD723;
+}
